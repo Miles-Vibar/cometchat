@@ -5,18 +5,20 @@ import android.content.Intent
 import android.util.Log
 import com.cometchat.chat.core.AppSettings
 import com.cometchat.chat.core.CometChat
+import com.cometchat.chat.core.CometChatNotifications
+import com.cometchat.chat.enums.PushPlatforms
 import com.cometchat.chat.exceptions.CometChatException
 import com.cometchat.chat.models.User
 import com.cometchat.chatuikit.shared.cometchatuikit.CometChatUIKit
 import com.cometchat.chatuikit.shared.cometchatuikit.UIKitSettings
+import com.google.firebase.messaging.FirebaseMessaging
 import com.mobileoptima.calldialer.core.security.SecurityHelper
 import com.mobileoptima.calldialer.core.security.Seed
 import com.mobileoptima.cometchat_ui_test.BuildConfig
 import com.mobileoptima.cometchat_ui_test.ConversationActivity
-import com.mobileoptima.cometchat_ui_test.MainActivity
-import com.mobileoptima.cometchat_ui_test.MessageActivity
+import com.mobileoptima.cometchat_ui_test.fcm.utils.AppConstants
 
-class CometChatManager(val main: MainActivity) {
+class CometChatManager(val main: Context) {
     private val authKey = SecurityHelper(Seed.secretKey).decrypt(Seed.authKey)
     private val appSettings = UIKitSettings.UIKitSettingsBuilder()
         .subscribePresenceForAllUsers()
@@ -45,10 +47,32 @@ class CometChatManager(val main: MainActivity) {
     }
 
     private fun loginUser() {
-        val login = "cometchat-uid-1"
+        val login = "cometchat-uid-2"
         val chatUser = "cometchat-uid-2"
         CometChatUIKit.login(login, object : CometChat.CallbackListener<User>() {
             override fun onSuccess(user: User) {
+                Log.d("CometChat", "Login successful for user: ${user.uid}")
+
+                FirebaseMessaging.getInstance().token.addOnCompleteListener { task ->
+                    if (task.isSuccessful) {
+                        val token = task.result
+                        CometChatNotifications.registerPushToken(
+                            token,
+                            PushPlatforms.FCM_ANDROID,
+                            AppConstants.FCMConstants.PROVIDER_ID,
+                            object : CometChat.CallbackListener<String?>() {
+                                override fun onSuccess(uid: String?) {
+                                    Log.d("CometChat", "Push token registered successfully for user: $uid")
+                                }
+                                override fun onError(e: CometChatException) {
+                                    Log.e("CometChat", "Failed to register push token: ${e.message}")
+                                }
+                            }
+                        )
+                    } else {
+                        Log.e("CometChat", "Failed to retrieve FCM token: ${task.exception?.message}")
+                    }
+                }
 
                 // ✅ Option 1: Launch One-to-One or Group Chat Screen
 //                 val intent = Intent(main, MessageActivity::class.java)
