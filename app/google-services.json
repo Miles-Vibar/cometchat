@@ -1,0 +1,174 @@
+{
+  "project_info": {
+    "project_number": "421267966253",
+    "project_id": "transcription-app-d1d90",
+    "storage_bucket": "transcription-app-d1d90.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421267966253:android:813ff8113a194d9689aba4",
+        "android_client_info": {
+          "package_name": "co.tinode.tindroidx"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "421267966253-8s4p583e3m7gasbg9smiio293sk13jkm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAthBNfxZUjYTyeBu7inS2lFF1RS18gcjE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "421267966253-8s4p583e3m7gasbg9smiio293sk13jkm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "421267966253-qv9ko1sah5me21spsrvgqbhvq1dg7fdt.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mobileoptima.videoTranscript",
+                "app_store_id": "6752634011"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421267966253:android:c1e4c759cf21f06989aba4",
+        "android_client_info": {
+          "package_name": "com.cometchat.sampleapp.kotlin.fcm"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "421267966253-8s4p583e3m7gasbg9smiio293sk13jkm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAthBNfxZUjYTyeBu7inS2lFF1RS18gcjE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "421267966253-8s4p583e3m7gasbg9smiio293sk13jkm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "421267966253-qv9ko1sah5me21spsrvgqbhvq1dg7fdt.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mobileoptima.videoTranscript",
+                "app_store_id": "6752634011"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421267966253:android:c7b10e0c4bd4c30d89aba4",
+        "android_client_info": {
+          "package_name": "com.mobileoptima.cometchat_ui_test"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "421267966253-8s4p583e3m7gasbg9smiio293sk13jkm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAthBNfxZUjYTyeBu7inS2lFF1RS18gcjE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "421267966253-8s4p583e3m7gasbg9smiio293sk13jkm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "421267966253-qv9ko1sah5me21spsrvgqbhvq1dg7fdt.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mobileoptima.videoTranscript",
+                "app_store_id": "6752634011"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421267966253:android:0309e839b46bc65a89aba4",
+        "android_client_info": {
+          "package_name": "com.mobileoptima.video_transcript"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "421267966253-1mlqhmhntsbq9vboqp5bo48h5284ogaf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mobileoptima.video_transcript",
+            "certificate_hash": "2f0104113adf1f5438debb07badbee071dd221b5"
+          }
+        },
+        {
+          "client_id": "421267966253-ge9umkp39ogp3n6m9bhbd6uciqpj72c0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mobileoptima.video_transcript",
+            "certificate_hash": "9b0d0a92683d913a68b76573c2fdc13c44714ebe"
+          }
+        },
+        {
+          "client_id": "421267966253-8s4p583e3m7gasbg9smiio293sk13jkm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAthBNfxZUjYTyeBu7inS2lFF1RS18gcjE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "421267966253-8s4p583e3m7gasbg9smiio293sk13jkm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "421267966253-qv9ko1sah5me21spsrvgqbhvq1dg7fdt.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mobileoptima.videoTranscript",
+                "app_store_id": "6752634011"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

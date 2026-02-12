@@ -1,6 +1,7 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
+    id("com.google.gms.google-services")
 }
 
 android {
@@ -22,6 +23,7 @@ android {
     buildTypes {
         val appId = "16751786758c85c0a"
         val region = "us"
+        val providerId = "test"
         release {
             isMinifyEnabled = false
             proguardFiles(
@@ -32,6 +34,7 @@ android {
         debug {
             buildConfigField("String", "COMETCHAT_APP_ID", "\"$appId\"")
             buildConfigField("String", "COMETCHAT_REGION", "\"$region\"")
+            buildConfigField("String", "COMETCHAT_PROVIDER_ID", "\"$providerId\"")
         }
     }
     compileOptions {
@@ -53,6 +56,8 @@ dependencies {
     implementation(libs.androidx.activity)
     implementation(libs.androidx.constraintlayout)
     implementation(libs.cometchat.ui.kit)
+    implementation(platform(libs.firebase.bom))
+    implementation(libs.firebase.analytics)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
